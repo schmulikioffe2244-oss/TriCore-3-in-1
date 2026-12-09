@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TrioBox</string>
+    <string name="nav_game">Torjäger</string>
+    <string name="nav_shopping">Einkauf</string>
+    <string name="nav_messages">Zeitkapsel</string>
+    <string name="notification_channel_name">Zukunfts-Nachrichten</string>
+    <string name="notification_channel_desc">Pop-up-Erinnerungen für deine geplanten Zeitkapsel-Nachrichten</string>
+</resources>

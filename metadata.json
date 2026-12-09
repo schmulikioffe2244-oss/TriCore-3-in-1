@@ -1,0 +1,6 @@
+{
+  "name": "TrioBox",
+  "description": "Offline 3-in-1 App mit 2D-Fußballspiel und Level-Editor, smarter Einkaufsliste mit Offline-Nährwertscanner und Zukunfts-Nachrichten mit Pop-up-Erinnerung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
